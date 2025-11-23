@@ -43,7 +43,6 @@
             this.pictureBox_xo_7 = new System.Windows.Forms.PictureBox();
             this.pictureBox_xo_8 = new System.Windows.Forms.PictureBox();
             this.pictureBox_xo_9 = new System.Windows.Forms.PictureBox();
-            this.label5 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox_xo_3)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox_xo_1)).BeginInit();
@@ -234,23 +233,11 @@
             this.pictureBox_xo_9.TabStop = false;
             this.pictureBox_xo_9.Click += new System.EventHandler(this.pictureBox10_Click);
             // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Stencil", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.ForeColor = System.Drawing.Color.White;
-            this.label5.Location = new System.Drawing.Point(829, -1);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(670, 85);
-            this.label5.TabIndex = 15;
-            this.label5.Text = "Tic Tac Toe Gmae";
-            // 
             // TicTacToeForm2
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
             this.ClientSize = new System.Drawing.Size(1575, 973);
-            this.Controls.Add(this.label5);
             this.Controls.Add(this.pictureBox_xo_9);
             this.Controls.Add(this.pictureBox_xo_8);
             this.Controls.Add(this.pictureBox_xo_7);
@@ -305,6 +292,5 @@
         private System.Windows.Forms.PictureBox pictureBox_xo_7;
         private System.Windows.Forms.PictureBox pictureBox_xo_8;
         private System.Windows.Forms.PictureBox pictureBox_xo_9;
-        private System.Windows.Forms.Label label5;
     }
 }
