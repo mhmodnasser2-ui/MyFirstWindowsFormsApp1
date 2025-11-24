@@ -98,7 +98,7 @@
             this.label4_Progress_Winner.Cursor = System.Windows.Forms.Cursors.Hand;
             this.label4_Progress_Winner.Font = new System.Drawing.Font("Stencil", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4_Progress_Winner.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(0)))));
-            this.label4_Progress_Winner.Location = new System.Drawing.Point(84, 552);
+            this.label4_Progress_Winner.Location = new System.Drawing.Point(146, 552);
             this.label4_Progress_Winner.Name = "label4_Progress_Winner";
             this.label4_Progress_Winner.Size = new System.Drawing.Size(502, 85);
             this.label4_Progress_Winner.TabIndex = 4;
@@ -115,6 +115,7 @@
             this.button1.TabIndex = 5;
             this.button1.Text = "Reset Gmae";
             this.button1.UseVisualStyleBackColor = false;
+            this.button1.Click += new System.EventHandler(this.button1_Click_1);
             // 
             // pictureBox_xo_3
             // 
@@ -126,6 +127,7 @@
             this.pictureBox_xo_3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox_xo_3.TabIndex = 6;
             this.pictureBox_xo_3.TabStop = false;
+            this.pictureBox_xo_3.Tag = "?";
             this.pictureBox_xo_3.Click += new System.EventHandler(this.pictureBox2_Click);
             // 
             // pictureBox1
@@ -148,6 +150,7 @@
             this.pictureBox_xo_1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox_xo_1.TabIndex = 7;
             this.pictureBox_xo_1.TabStop = false;
+            this.pictureBox_xo_1.Tag = "?";
             this.pictureBox_xo_1.Click += new System.EventHandler(this.pictureBox3_Click);
             // 
             // pictureBox_xo_2
@@ -160,6 +163,7 @@
             this.pictureBox_xo_2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox_xo_2.TabIndex = 8;
             this.pictureBox_xo_2.TabStop = false;
+            this.pictureBox_xo_2.Tag = "?";
             this.pictureBox_xo_2.Click += new System.EventHandler(this.pictureBox4_Click);
             // 
             // pictureBox_xo_4
@@ -172,6 +176,7 @@
             this.pictureBox_xo_4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox_xo_4.TabIndex = 9;
             this.pictureBox_xo_4.TabStop = false;
+            this.pictureBox_xo_4.Tag = "?";
             this.pictureBox_xo_4.Click += new System.EventHandler(this.pictureBox5_Click);
             // 
             // pictureBox_xo_5
@@ -184,6 +189,7 @@
             this.pictureBox_xo_5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox_xo_5.TabIndex = 10;
             this.pictureBox_xo_5.TabStop = false;
+            this.pictureBox_xo_5.Tag = "?";
             this.pictureBox_xo_5.Click += new System.EventHandler(this.pictureBox6_Click);
             // 
             // pictureBox_xo_6
@@ -196,6 +202,7 @@
             this.pictureBox_xo_6.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox_xo_6.TabIndex = 11;
             this.pictureBox_xo_6.TabStop = false;
+            this.pictureBox_xo_6.Tag = "?";
             this.pictureBox_xo_6.Click += new System.EventHandler(this.pictureBox7_Click);
             // 
             // pictureBox_xo_7
@@ -208,6 +215,7 @@
             this.pictureBox_xo_7.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox_xo_7.TabIndex = 12;
             this.pictureBox_xo_7.TabStop = false;
+            this.pictureBox_xo_7.Tag = "?";
             this.pictureBox_xo_7.Click += new System.EventHandler(this.pictureBox8_Click);
             // 
             // pictureBox_xo_8
@@ -220,6 +228,7 @@
             this.pictureBox_xo_8.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox_xo_8.TabIndex = 13;
             this.pictureBox_xo_8.TabStop = false;
+            this.pictureBox_xo_8.Tag = "?";
             this.pictureBox_xo_8.Click += new System.EventHandler(this.pictureBox9_Click);
             // 
             // pictureBox_xo_9
@@ -232,6 +241,7 @@
             this.pictureBox_xo_9.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox_xo_9.TabIndex = 14;
             this.pictureBox_xo_9.TabStop = false;
+            this.pictureBox_xo_9.Tag = "?";
             this.pictureBox_xo_9.Click += new System.EventHandler(this.pictureBox10_Click);
             // 
             // label5
