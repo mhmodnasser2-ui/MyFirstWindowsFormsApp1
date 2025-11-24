@@ -128,7 +128,7 @@
             this.pictureBox_xo_3.TabIndex = 6;
             this.pictureBox_xo_3.TabStop = false;
             this.pictureBox_xo_3.Tag = "?";
-            this.pictureBox_xo_3.Click += new System.EventHandler(this.pictureBox2_Click);
+            this.pictureBox_xo_3.Click += new System.EventHandler(this.button_Click);
             // 
             // pictureBox1
             // 
@@ -151,7 +151,7 @@
             this.pictureBox_xo_1.TabIndex = 7;
             this.pictureBox_xo_1.TabStop = false;
             this.pictureBox_xo_1.Tag = "?";
-            this.pictureBox_xo_1.Click += new System.EventHandler(this.pictureBox3_Click);
+            this.pictureBox_xo_1.Click += new System.EventHandler(this.button_Click);
             // 
             // pictureBox_xo_2
             // 
@@ -164,7 +164,7 @@
             this.pictureBox_xo_2.TabIndex = 8;
             this.pictureBox_xo_2.TabStop = false;
             this.pictureBox_xo_2.Tag = "?";
-            this.pictureBox_xo_2.Click += new System.EventHandler(this.pictureBox4_Click);
+            this.pictureBox_xo_2.Click += new System.EventHandler(this.button_Click);
             // 
             // pictureBox_xo_4
             // 
@@ -177,7 +177,7 @@
             this.pictureBox_xo_4.TabIndex = 9;
             this.pictureBox_xo_4.TabStop = false;
             this.pictureBox_xo_4.Tag = "?";
-            this.pictureBox_xo_4.Click += new System.EventHandler(this.pictureBox5_Click);
+            this.pictureBox_xo_4.Click += new System.EventHandler(this.button_Click);
             // 
             // pictureBox_xo_5
             // 
@@ -190,7 +190,7 @@
             this.pictureBox_xo_5.TabIndex = 10;
             this.pictureBox_xo_5.TabStop = false;
             this.pictureBox_xo_5.Tag = "?";
-            this.pictureBox_xo_5.Click += new System.EventHandler(this.pictureBox6_Click);
+            this.pictureBox_xo_5.Click += new System.EventHandler(this.button_Click);
             // 
             // pictureBox_xo_6
             // 
@@ -203,7 +203,7 @@
             this.pictureBox_xo_6.TabIndex = 11;
             this.pictureBox_xo_6.TabStop = false;
             this.pictureBox_xo_6.Tag = "?";
-            this.pictureBox_xo_6.Click += new System.EventHandler(this.pictureBox7_Click);
+            this.pictureBox_xo_6.Click += new System.EventHandler(this.button_Click);
             // 
             // pictureBox_xo_7
             // 
@@ -216,7 +216,7 @@
             this.pictureBox_xo_7.TabIndex = 12;
             this.pictureBox_xo_7.TabStop = false;
             this.pictureBox_xo_7.Tag = "?";
-            this.pictureBox_xo_7.Click += new System.EventHandler(this.pictureBox8_Click);
+            this.pictureBox_xo_7.Click += new System.EventHandler(this.button_Click);
             // 
             // pictureBox_xo_8
             // 
@@ -229,7 +229,7 @@
             this.pictureBox_xo_8.TabIndex = 13;
             this.pictureBox_xo_8.TabStop = false;
             this.pictureBox_xo_8.Tag = "?";
-            this.pictureBox_xo_8.Click += new System.EventHandler(this.pictureBox9_Click);
+            this.pictureBox_xo_8.Click += new System.EventHandler(this.button_Click);
             // 
             // pictureBox_xo_9
             // 
@@ -242,7 +242,7 @@
             this.pictureBox_xo_9.TabIndex = 14;
             this.pictureBox_xo_9.TabStop = false;
             this.pictureBox_xo_9.Tag = "?";
-            this.pictureBox_xo_9.Click += new System.EventHandler(this.pictureBox10_Click);
+            this.pictureBox_xo_9.Click += new System.EventHandler(this.button_Click);
             // 
             // label5
             // 

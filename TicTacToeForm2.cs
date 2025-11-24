@@ -152,9 +152,9 @@ namespace MyFirstWindowsFormsApp1
 
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private void button_Click(object sender, EventArgs e)
         {
-
+            ChangeImage((PictureBox)sender);
         }
 
         private void label1_Click(object sender, EventArgs e)
@@ -188,66 +188,12 @@ namespace MyFirstWindowsFormsApp1
 
        
 
-        private void pictureBox3_Click(object sender, EventArgs e)
-        {
-          
-            ChangeImage(pictureBox_xo_1);
-
-        }
-
-        private void pictureBox4_Click(object sender, EventArgs e)
-        {
-
-            ChangeImage(pictureBox_xo_2);
-
-        }
-
+      
         private void label2_Turn_Player_Click(object sender, EventArgs e)
         {
 
         }
 
-        private void pictureBox2_Click(object sender, EventArgs e)
-        {
-
-            ChangeImage(pictureBox_xo_3);
-        }
-
-        private void pictureBox5_Click(object sender, EventArgs e)
-        {
-
-            ChangeImage(pictureBox_xo_4);
-        }
-
-        private void pictureBox6_Click(object sender, EventArgs e)
-        {
-
-            ChangeImage(pictureBox_xo_5);
-        }
-
-        private void pictureBox7_Click(object sender, EventArgs e)
-        {
-
-            ChangeImage(pictureBox_xo_6);
-        }
-
-        private void pictureBox8_Click(object sender, EventArgs e)
-        {
-
-            ChangeImage(pictureBox_xo_7);
-        }
-
-        private void pictureBox9_Click(object sender, EventArgs e)
-        {
-            ChangeImage(pictureBox_xo_8);
-
-        }
-
-        private void pictureBox10_Click(object sender, EventArgs e)
-        {
-
-            ChangeImage(pictureBox_xo_9);
-        }
         void RestartButton(PictureBox picture)
         {
             picture.Enabled = true;
